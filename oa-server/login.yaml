@@ -1,0 +1,17 @@
+- generic [ref=e5]:
+  - generic [ref=e6]:
+    - heading "企业 OA 办公系统" [level=3] [ref=e7]
+    - text: Enterprise Office Automation
+  - generic [ref=e8]:
+    - generic [ref=e14]:
+      - img "user" [ref=e16]:
+        - img [ref=e17]
+      - 'textbox "用户名: admin" [active] [ref=e19]'
+    - generic [ref=e25]:
+      - img "lock" [ref=e27]:
+        - img [ref=e28]
+      - 'textbox "密码: 123456" [ref=e30]'
+      - img "eye-invisible" [ref=e32] [cursor=pointer]:
+        - img [ref=e33]
+    - button "登 录" [ref=e41] [cursor=pointer]:
+      - generic [ref=e42]: 登 录

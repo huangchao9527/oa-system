@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+oa-server/**/target/
+*.jar
+*.war
+
+# Maven distribution (downloaded for build)
+oa-server/apache-maven-*/
+oa-server/maven.zip
+oa-server/maven.tar.gz
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build
+dist/
+build/
+
+# Logs
+*.log
+logs/
+
+# Cache
+.npm-cache/
+.mvn/wrapper/maven-wrapper.jar
+
+# Test tools
+.playwright-cli/
+
+# Test
+coverage/
+
+# Screenshots (generated during debug)
+screenshots/
